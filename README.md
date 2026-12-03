@@ -43,4 +43,4 @@ test/recipe_test.dart
 7. Build APK: `flutter build apk --release`
 
 ## Demo Web
-https://USERNAME.github.io/dapur_pintar/
+https://fahmizaki45.github.io/dapur_pintar/
